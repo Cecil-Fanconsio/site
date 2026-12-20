@@ -7,8 +7,6 @@ const add = Id("add");
 const subtract = Id("subtract");
 const reset = Id("reset");
 
-counter.textContent = count; /* sets counter to 0 */
-
 add.addEventListener("click", () => {
   count++;
   counter.textContent = count;
