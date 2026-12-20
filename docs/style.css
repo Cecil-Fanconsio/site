@@ -1,4 +1,4 @@
-:root {
+:root { /*  Maple font mono colours */
 	--rp-base: #191724;
 	--rp-surface: #1f1d2e;
 	--rp-overlay: #26233a;
@@ -16,14 +16,30 @@
 	--rp-highlight-high: #524f67;
 }
 
+@font-face {
+    font-family: 'Maple Mono';
+    src: url('fonts/MapleMono-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Maple Mono';
+    src: url('fonts/MapleMono-Bold.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+
 body {
     background-image: linear-gradient(
         var(--rp-base),
         var(--rp-surface),
         var(--rp-overlay)
     );
-
     min-height: 100vh;
+    font-family: "Maple Mono", monospace;
 
 }
 
