@@ -49,13 +49,14 @@ p {
 
 h1 {
     color: var(--rp-rose);
-    padding: 25%;
+    padding: 25px;
     border: 4px solid var(--rp-pine);
     border-radius: 4px
 }
 
-btn1 {
-    color: var(--rp-love);
+.button {
+    color: #e0def4;
+    background-color: var(--rp-love);
     padding: 25%;
     border: 4px solid var(--rp-pine);
     border-radius: 4px
