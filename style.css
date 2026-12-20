@@ -48,5 +48,15 @@ p {
 }
 
 h1 {
-    color:#ebbcba
+    color: var(--rp-rose);
+    padding: 25%;
+    border: 4px solid var(--rp-pine);
+    border-radius: 4px
+}
+
+btn1 {
+    color: var(--rp-love);
+    padding: 25%;
+    border: 4px solid var(--rp-pine);
+    border-radius: 4px
 }
