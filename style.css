@@ -71,7 +71,7 @@ h2 {
     font-family: "Maple Mono", monospace;
 }
 
-.button::hover {
+.button:hover {
     background-color: var(--rp-subtle);
 }
 
