@@ -28,7 +28,7 @@ reset.addEventListener("click", () => {
 // Toggles audio being paused and unpaused
 playPause.addEventListener("click", () => {
 
-  if (ambience.paused()) {
+  if (ambience.paused) {
     ambience.play()
   } else {
     ambience.pause()

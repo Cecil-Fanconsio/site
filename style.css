@@ -85,13 +85,13 @@ input {
     font-family: "Maple Mono", monospace;
 }
 
-.playPause {
+#playPause {
     position: fixed;
     bottom: 10%;
     right: 10%
 }
 
-.volume {
+#volume {
     position: fixed;
     bottom: 5%;
     right: 10%
