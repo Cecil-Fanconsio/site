@@ -35,7 +35,7 @@ playPause.addEventListener("click", () => {
   }
 })
 
-volume.addEventListener(input, () => {
+volume.addEventListener("input", () => {
 
   ambience.volume = volume.value;
 })
