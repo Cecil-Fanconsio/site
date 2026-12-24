@@ -14,7 +14,7 @@
         I hope you enjoy.
     </h1>
 
-    <audio controls loop>
+    <audio id="ambience" autoplay loop>
         <source src="audio/1482107_distrust.mp3" type="audio/mpeg">
     </audio>
 
@@ -35,6 +35,19 @@
         <button class="button" id="subtract">Subtract 1</button>
         <button class="button" id ="reset">Set to 0</button>
     </div>
+
+
+    <button id="playPause">⏯</button>
+    <input
+        type="range"
+        id="volume"
+        min="0"
+        max="1"
+        value="0.5"
+        step="0.1"
+    >
+
+
 
 </body>
 
