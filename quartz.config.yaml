@@ -17,7 +17,7 @@ configuration:
     cdnCaching: true
     typography:
       header: Schibsted Grotesk
-      body: Architect Daughter
+      body: Architects Daughter
       code: IBM Plex Mono
     colors:
       lightMode:
