@@ -1,6 +1,7 @@
 ---
-title: Welcome to Quartz
+title: Me website
 ---
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+## Hiya!
+
+This is a website for all the goofy stuff I'll be doing :)

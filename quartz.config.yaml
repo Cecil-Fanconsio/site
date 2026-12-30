@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: Me site
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -97,8 +97,9 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: minimal
+      theme: Minimal
       mode: both
+      styleSettings: ./style-settings.json
   - source: "@quartz-community/explicit-publish"
     enabled: false
   - source: "@quartz-community/unlisted-pages"
