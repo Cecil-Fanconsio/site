@@ -1,0 +1,5 @@
+html[saved-theme="dark"] body {
+
+    --background-primary: #0b1d36;
+    --color-accent: #ffcfd2;
+}

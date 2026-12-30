@@ -16,9 +16,12 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Architects Daughter
+      header:
+        name: Architects daughter
+        weights: [400]
+      body: Inter
       code: IBM Plex Mono
+
     colors:
       lightMode:
         light: "#faf8f8"
@@ -45,6 +48,39 @@ configuration:
   contentIndex:
     enableSiteMap: true
     enableRSS: true
+  fonts:
+    useThemeFonts: false
+    fontOrigin: googleFonts
+
+    body: Inter
+    code: IBM Plex Mono
+
+    header:
+      name: Architects Daughter
+      weights: [400]
+
+    title:
+      name: Architects Daughter
+      weights: [400]
+
+    h1:
+      name: Architects Daughter
+      weights: [400]
+    h2:
+      name: Architects Daughter
+      weights: [400]
+    h3:
+      name: Architects Daughter
+      weights: [400]
+    h4:
+      name: Architects Daughter
+      weights: [400]
+    h5:
+      name: Architects Daughter
+      weights: [400]
+    h6:
+      name: Architects Daughter
+      weights: [400]
 plugins:
   - source: "@quartz-community/created-modified-date"
     enabled: true
@@ -97,8 +133,10 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: Minimal
+      theme: rose pine
       mode: both
+      themeFonts: false
+      snippets: [quartz/styles/snippet.css ]
   - source: "@quartz-community/explicit-publish"
     enabled: false
   - source: "@quartz-community/unlisted-pages"
