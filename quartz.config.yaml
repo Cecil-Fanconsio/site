@@ -99,7 +99,6 @@ plugins:
     options:
       theme: Minimal
       mode: both
-      styleSettings: ./style-settings.json
   - source: "@quartz-community/explicit-publish"
     enabled: false
   - source: "@quartz-community/unlisted-pages"
